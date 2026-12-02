@@ -1,0 +1,12 @@
+body { font-family: Georgia, serif; background: #f4f1ea; color: #222; margin: 0; }
+nav { background: #2b2b2b; padding: 1rem; display: flex; gap: 1.5rem; justify-content: center; }
+nav a { color: #fff; text-decoration: none; }
+main { max-width: 640px; margin: 2rem auto; padding: 0 1rem; text-align: center; }
+.quote { background: #fff; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,.1); }
+.quote p { font-size: 1.4rem; font-style: italic; }
+.quote footer { margin-top: 1rem; color: #666; }
+.button { display: inline-block; margin-top: 1.5rem; padding: .6rem 1.2rem; background: #2b2b2b; color: #fff; border-radius: 6px; text-decoration: none; }
+.error { color: #b00020; }
+.history { list-style: none; padding: 0; text-align: left; }
+.history li { background: #fff; padding: 1rem; margin-bottom: .8rem; border-radius: 6px; }
+.history small { color: #666; }

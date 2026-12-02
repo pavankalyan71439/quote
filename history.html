@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Quote History</h2>
+  {% if quotes %}
+    <ul class="history">
+      {% for q in quotes %}
+        <li>
+          <p>“{{ q.text }}”</p>
+          <small>— {{ q.author }} · fetched {{ q.fetched_at }}</small>
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>No quotes yet. Fetch one from the home page.</p>
+  {% endif %}
+{% endblock %}
